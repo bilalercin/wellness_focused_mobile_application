@@ -21,12 +21,14 @@ The app includes:
 
 ### Chat
 
-<img src="assets/screenshots/chat.png" width="50" alt="Chat"<
+<img src="assets/screenshots/chat.png" width="50" alt="Chat">
 
 
 ### History
 
-![History screen](assets/screenshots/history.png)
+
+<img src="assets/screenshots/histoty.png" width="50" alt="History">
+
 
 ## Architecture
 
