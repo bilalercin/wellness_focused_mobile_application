@@ -17,7 +17,7 @@ The app includes:
 
 ### Coaches
 
-![Coaches screen](assets/screenshots/coaches.png)
+<img src="assets/screenshots/coaches.png" width="500" alt="Coaches screen">
 
 ### Chat
 
