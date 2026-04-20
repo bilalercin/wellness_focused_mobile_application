@@ -17,11 +17,12 @@ The app includes:
 
 ### Coaches
 
-<img src="assets/screenshots/coaches.png" width="500" alt="Coaches screen">
+<img src="assets/screenshots/coaches.png" width="50" alt="Coaches screen">
 
 ### Chat
 
-![Chat screen](assets/screenshots/chat.png)
+<img src="assets/screenshots/chat.png" width="50" alt="Chat"<
+
 
 ### History
 
