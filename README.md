@@ -27,7 +27,7 @@ The app includes:
 ### History
 
 
-<img src="assets/screenshots/histoty.png" width="50" alt="History">
+<img src="assets/screenshots/history.png" width="50" alt="History">
 
 
 ## Architecture
